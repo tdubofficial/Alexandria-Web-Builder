@@ -1,8 +1,8 @@
 {
   "version": "1.2.0",
   "siteMeta": {
-    "name": "Alexandria Template Site",
-    "domain": "template.alexandriaweb.com",
+    "name": "Alexandria Web Builder",
+    "domain": "alexandriawebbuilder.com",
     "language": "en",
     "description": "The AI-orchestrated, edge-deployed web engine."
   },
