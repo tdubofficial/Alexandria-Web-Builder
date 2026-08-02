@@ -1,0 +1,14 @@
+name = "alexandria-web-builder"
+compatibility_date = "2026-05-18"
+pages_build_output_dir = "out"
+
+# Bind the serverless SQL database (D1)
+[[d1_databases]]
+binding = "DB"
+database_name = "alexandria_db"
+database_id = "YOUR_CLOUDFLARE_D1_ID" # You'll grab this from the Cloudflare Dashboard once per site
+
+# Setup KV namespace if we need caching for adaptive asset optimization
+[[kv_namespaces]]
+binding = "CACHE_KV"
+id = "YOUR_CLOUDFLARE_KV_ID"

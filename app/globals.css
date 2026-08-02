@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Cross-document View Transitions (Interop 2026 baseline; MPA static export). */
+@view-transition { navigation: auto; }
+
+/* css animation tier — native scroll-driven animations, compositor thread, zero JS.
+   Chromium + Safari; other engines render static (graceful degradation). */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .sda-fade    { animation: sda-fade linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    .sda-fade-up { animation: sda-fade-up linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    .sda-rise    { animation: sda-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+  }
+}
+@keyframes sda-fade    { from { opacity: 0 } to { opacity: 1 } }
+@keyframes sda-fade-up { from { opacity: 0; transform: translateY(24px) } to { opacity: 1; transform: none } }
+@keyframes sda-rise    { from { opacity: 0; transform: translateY(48px) } to { opacity: 1; transform: none } }
+
+/* Accessibility floor: kill view transitions for reduced-motion users. */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*), ::view-transition-new(*) { animation: none; }
+}

@@ -1,0 +1,41 @@
+{
+  "$comment": "Adapt shape to the engine's existing skill registry. Entries added by the four-skill drop-in.",
+  "schemaVersion": "1.1.0",
+  "skills": [
+    {
+      "id": "alexandria-design",
+      "kind": "design",
+      "path": ".claude/skills/alexandria-design/SKILL.md",
+      "dependsOn": ["ui-ux-pro-max"],
+      "bridge": "alexandria-design-bridge.py",
+      "produces": ["theme", "pages[].blocks"]
+    },
+    {
+      "id": "motion-animation",
+      "kind": "animation-driver",
+      "driver": "motion",
+      "default": true,
+      "path": ".claude/skills/motion-animation/SKILL.md",
+      "package": { "name": "motion", "import": "motion/react", "replaces": "framer-motion" },
+      "produces": ["theme.motion", "pages[].blocks[].animation"]
+    },
+    {
+      "id": "gsap-animation",
+      "kind": "animation-driver",
+      "driver": "gsap",
+      "default": false,
+      "path": ".claude/skills/gsap-animation/SKILL.md",
+      "package": { "name": "gsap", "peers": ["@gsap/react"] },
+      "effects": ["scrub-parallax", "pin-reveal", "split-lines", "draw", "morph"],
+      "licenseNote": "Free for client sites. Prohibited inside a hosted no-code visual animation builder that competes with Webflow — legal review required before that surface ships.",
+      "produces": ["pages[].blocks[].animation.gsap"]
+    },
+    {
+      "id": "seedance-video",
+      "kind": "media-prompt",
+      "path": ".claude/skills/seedance-video/SKILL.md",
+      "target": "Seedance 2.0",
+      "produces": ["pages[].blocks[].props.backgroundVideo", "pages[].blocks[].props.poster"]
+    }
+  ]
+}

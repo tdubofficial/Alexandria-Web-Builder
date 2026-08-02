@@ -1,0 +1,88 @@
+# SEEDANCE 2.0 EFFECTS BREAKDOWN — CALIBRATION REFERENCE
+# Two web-scoped examples: (A) a seamless hero background loop, (B) a product film excerpt.
+# Match this level of specificity when writing prompts. Describe the visual result, not the tool.
+
+════════════════════════════════════════════════════════════════════
+EXAMPLE A — HERO BACKGROUND LOOP  (role: seamless hero loop, 8s, text-safe)
+════════════════════════════════════════════════════════════════════
+Brief: warm architectural interior for a boutique studio site. Calm, premium,
+loops seamlessly, leaves negative space center-frame for a headline overlay.
+
+## SHOT-BY-SHOT EFFECTS TIMELINE
+
+SHOT 1 (00:00-00:04) — Slow Dolly Through Light
+• EFFECT: continuous slow dolly-in + soft volumetric light shift
+• Camera glides forward through a sunlit interior at a steady, near-imperceptible pace
+• Dust motes drift through diagonal window light; no cuts, no shake
+• Center of frame stays open and uncluttered — a wall of soft light where headline text will sit
+• Speed constant at 100% — stillness is the point
+
+SHOT 2 (00:04-00:08) — Return Path (loop close)
+• EFFECT: reverse-mirrored dolly path + matched light
+• Camera continues forward but the environment resolves back toward the opening framing
+• Final frame matches Shot 1's first frame in composition, exposure, and light angle so the loop is seamless
+• No transition device — the loop IS the transition; the join must be invisible
+• This is the SIGNATURE REQUIREMENT: seamlessness over spectacle
+
+## MASTER EFFECTS INVENTORY
+1. Slow dolly (camera) — used 2x (S1, S2) — continuous forward glide, the whole motion of the piece
+2. Volumetric light / dust (optical) — used 1x (S1) — premium atmosphere, hides compression banding
+3. Seamless loop match (compositing) — used 1x (S2) — first/last frame identity for infinite playback
+
+## EFFECTS DENSITY MAP
+00:00-00:04 = LOW (dolly + light — 2 effects in 4s)
+00:04-00:08 = LOW (dolly + loop-match — 2 effects in 4s)
+Background loops should sit LOW throughout — motion supports text, never competes with it.
+
+## ENERGY ARC
+Two-beat, flat-calm by design. Act 1 draws the eye inward; Act 2 returns it home
+so the loop breathes without a visible seam. The energy never spikes — a background
+that peaks pulls focus from the headline it exists to support.
+
+════════════════════════════════════════════════════════════════════
+EXAMPLE B — PRODUCT FILM EXCERPT  (role: product film, first 6s of ~16s)
+════════════════════════════════════════════════════════════════════
+Brief: matte-ceramic pour-over coffee set, morning kitchen, editorial, tactile.
+
+## SHOT-BY-SHOT EFFECTS TIMELINE
+
+SHOT 1 (00:00-00:01) — Macro Steam Rise
+• EFFECT: extreme macro + shallow rack focus (back-to-front)
+• Opens tight on steam curling off dark liquid; focus pulls from steam tip to vessel rim
+• Warm side-light rakes across the ceramic's matte grain
+• Speed ~40% — steam moves in luxurious slow motion
+• Exits by pulling focus fully to the rim, cueing the next reveal
+
+SHOT 2 (00:01-00:03) — Pour Reveal
+• EFFECT: speed ramp (accel from 40% to 100%) + subtle handheld micro-parallax
+• A slow-mo pour snaps up to real time as the stream hits the filter
+• Faint handheld drift adds life without shake
+• Amber liquid catches the window light — the product's hero material moment
+• This is the SIGNATURE VISUAL EFFECT
+
+SHOT 3 (00:03-00:04) — Top-Down Bloom
+• EFFECT: cut to overhead + digital push-in (scale-in)
+• Hard cut to a top-down of the coffee bed blooming; frame scales gently inward
+• Concentric bloom pattern centered; symmetry does the compositional work
+
+SHOT 4 (00:04-00:06) — Hands & Object
+• EFFECT: 100% speed + soft focus breathing
+• Hands lift the finished cup into frame; focus settles as it enters
+• Grade warms slightly toward the finish — the calm landing the film builds to
+
+## MASTER EFFECTS INVENTORY
+1. Rack focus (optical) — 2x (S1, S4) — draws the eye, sells tactility
+2. Speed ramp (speed) — 1x (S2) — the energetic pivot of the film
+3. Macro (camera) — 1x (S1) — intimacy and material detail
+4. Digital push-in (digital) — 1x (S3) — momentum on an otherwise static overhead
+5. Handheld micro-parallax (camera) — 1x (S2) — organic life
+
+## EFFECTS DENSITY MAP
+00:00-00:03 = MEDIUM (macro + rack focus + speed ramp + parallax — 4 effects in 3s)
+00:03-00:06 = LOW (cut + push-in + focus breathe — clean, lets the product land)
+
+## ENERGY ARC
+Act 1 (0-1s): intimate macro hook — draw them in close.
+Act 2 (1-4s): the pour ramp is the spike — the one moment of kinetic energy.
+Act 3 (4-6s): settle to the finished cup — resolve calm, editorial, done.
+Contrast is the whole game: one ramp lands harder because everything around it is quiet.
