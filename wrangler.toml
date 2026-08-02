@@ -6,9 +6,9 @@ pages_build_output_dir = "out"
 [[d1_databases]]
 binding = "DB"
 database_name = "alexandria_db"
-database_id = "YOUR_CLOUDFLARE_D1_ID" # You'll grab this from the Cloudflare Dashboard once per site
+database_id = "2e8aff59-1be4-4110-b89c-e131b44479c9" # You'll grab this from the Cloudflare Dashboard once per site
 
 # Setup KV namespace if we need caching for adaptive asset optimization
 [[kv_namespaces]]
 binding = "CACHE_KV"
-id = "YOUR_CLOUDFLARE_KV_ID"
+id = "9681529ad6874867ba130202518b8055"
