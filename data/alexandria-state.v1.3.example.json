@@ -1,0 +1,185 @@
+{
+  "version": "1.3.0",
+  "siteMeta": {
+    "name": "Alexandria Template Site",
+    "domain": "template.alexandriaweb.com",
+    "language": "en",
+    "designRead": {
+      "read": "Product landing for technical founders evaluating build platforms, with a confident engineering-editorial language, leaning toward warm-neutral surfaces with a deep teal anchor and paired display/body type.",
+      "dials": {
+        "variance": 7,
+        "motion": 5,
+        "density": 4
+      }
+    }
+  },
+  "theme": {
+    "colors": {
+      "primary": "#0F766E",
+      "primaryInk": "#115E59",
+      "accent": "#C2410C",
+      "accentInk": "#9A3412",
+      "background": "#FAF9F6",
+      "surface": "#FFFFFF",
+      "textPrimary": "#1C1917",
+      "textSecondary": "#57534E"
+    },
+    "typography": {
+      "fontHeading": "'Fraunces', Georgia, serif",
+      "fontBody": "'Inter', -apple-system, sans-serif",
+      "baseSize": "16px"
+    },
+    "borderRadius": "12px"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "title": "Home",
+      "blocks": [
+        {
+          "id": "hero-home",
+          "type": "HeroBlock",
+          "props": {
+            "layout": {
+              "bias": "left"
+            },
+            "headline": "Describe the site. Ship the site.",
+            "subheadline": "Alexandria turns a plain-language brief into a validated, edge-deployed website — GitHub as source of truth, Cloudflare as the runtime, nothing to maintain.",
+            "ctaText": "See how it works",
+            "ctaLink": "/process",
+            "animation": {
+              "driver": "css",
+              "preset": "reveal-up",
+              "respectReducedMotion": true
+            }
+          }
+        },
+        {
+          "id": "features-home",
+          "type": "FeatureGridBlock",
+          "props": {
+            "layout": {
+              "bias": "left"
+            },
+            "features": [
+              {
+                "title": "One canvas, whole site",
+                "description": "Every page, color, and word of a client site lives in a single validated JSON file. Change the file, change the site — no rebuild of components, ever, because the rendering engine was built once and reused across every project."
+              },
+              {
+                "title": "Edge-native data",
+                "description": "Contact forms, member portals, and audit logs run on D1 and KV at Cloudflare's edge."
+              },
+              {
+                "title": "Validated before it ships",
+                "description": "Zod schema checks, structural anti-slop lint, and CI smoke tests gate every deploy."
+              },
+              {
+                "title": "AI-authored, human-approved",
+                "description": "Claude drafts the canvas from your brief; you review the live preview before anything reaches production."
+              }
+            ]
+          }
+        },
+        {
+          "id": "cta-home",
+          "type": "CTABannerBlock",
+          "props": {
+            "layout": {
+              "bias": "right"
+            },
+            "headline": "Bring the next brief.",
+            "ctaText": "Start a build",
+            "ctaLink": "/contact"
+          }
+        }
+      ]
+    },
+    {
+      "path": "/process",
+      "title": "Process",
+      "blocks": [
+        {
+          "id": "process-steps",
+          "type": "ProcessBlock",
+          "props": {
+            "layout": {
+              "bias": "left"
+            },
+            "headline": "From brief to production in four moves",
+            "steps": [
+              {
+                "title": "Describe",
+                "description": "You write a plain-language brief: who the site is for, what it must do, how it should feel."
+              },
+              {
+                "title": "Author",
+                "description": "Claude reads the brief, sets a design direction, and writes the full canvas — copy included."
+              },
+              {
+                "title": "Preview",
+                "description": "The multi-page preview renders instantly. You edit in conversation until it's right."
+              },
+              {
+                "title": "Ship",
+                "description": "One command commits to GitHub and deploys to Cloudflare Pages with database bindings attached."
+              }
+            ],
+            "animation": {
+              "driver": "motion",
+              "preset": "stagger-in",
+              "respectReducedMotion": true
+            }
+          }
+        },
+        {
+          "id": "cta-process",
+          "type": "CTABannerBlock",
+          "props": {
+            "layout": {
+              "bias": "center"
+            },
+            "headline": "Ready when your brief is.",
+            "ctaText": "Talk to us",
+            "ctaLink": "/contact"
+          }
+        }
+      ]
+    },
+    {
+      "path": "/contact",
+      "title": "Contact",
+      "blocks": [
+        {
+          "id": "contact-form",
+          "type": "ContactFormBlock",
+          "props": {
+            "layout": {
+              "bias": "left"
+            },
+            "headline": "Tell us about the site you need",
+            "subheadline": "A paragraph is enough. We'll reply with a live preview link, not a proposal deck.",
+            "formId": "template-contact",
+            "submitLabel": "Send the brief"
+          }
+        }
+      ]
+    }
+  ],
+  "navigation": {
+    "links": [
+      {
+        "label": "Home",
+        "path": "/"
+      },
+      {
+        "label": "Process",
+        "path": "/process"
+      },
+      {
+        "label": "Contact",
+        "path": "/contact"
+      }
+    ]
+  }
+}
